@@ -11,6 +11,7 @@ $routes->get('/', 'Dashboard::index');
 $routes->get('/dashboard', 'Dashboard::index', ['filter' => 'authCheck']);
 $routes->get('dashboard', 'Dashboard::index');
 $routes->get('sample-page', 'Dashboard::samplePage');
+$routes->get('sample-page', 'Dashboard::samplePage');
 
 
 // UI Routes
